@@ -20,7 +20,7 @@ Steps
 Prerequisites
 * Go to [choonchernlim-archetype-webapp's pom.xml](https://github.com/choonchernlim/choonchernlim-archetype-webapp/blob/master/pom.xml).
 * Remember `maven.min.version` value.
-* If your Maven version is earlier than `maven.min.version`, install the latest version from [Apache Maven](https://maven.apache.org/download.cgi) or [Homebrew](http://brew.sh/) it.
+* If your Maven version is earlier than `maven.min.version`, install the latest version using [Homebrew](http://brew.sh/) (preferred) or from [Apache Maven](https://maven.apache.org/download.cgi).
 
 Steps
 * `Build, Execution, Deployment` > `Build Tools` > `Maven`.
@@ -50,7 +50,7 @@ Steps
 Prerequisites
 * Go to [choonchernlim-archetype-webapp's WAR pom.xml](https://github.com/choonchernlim/choonchernlim-archetype-webapp/blob/master/choonchernlim-archetype-webapp-webapp/choonchernlim-archetype-webapp-webapp-war/pom.xml).
 * Remember `nodeVersion` value under `frontend-maven-plugin`.
-* If your Node.js version is earlier than `nodeVersion`, install the latest version using [Node Version Manager](https://github.com/creationix/nvm) (preferred) or from [Node.js](https://nodejs.org/).
+* If your Node.js version is earlier than `nodeVersion`, install the specific version using [Node Version Manager](https://github.com/creationix/nvm) (preferred) or from [Node.js](https://nodejs.org/).
 
 Steps
 * `Languages & Frameworks` > `JavaScript` > `Code Quality Tools` > `ESLint`.
