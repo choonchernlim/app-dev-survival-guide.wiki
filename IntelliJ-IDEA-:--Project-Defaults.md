@@ -15,6 +15,8 @@ Steps
 * `Editor` > `Code Style`
 * Set **Scheme** to `AppDev`.
 
+[[https://github.com/choonchernlim/app-dev-survival-guide/blob/master/intellij-idea/code-style.png|alt=Code Style]]
+
 ### Maven
 
 Prerequisites
@@ -26,6 +28,8 @@ Steps
 * `Build, Execution, Deployment` > `Build Tools` > `Maven`.
 * Check **Always update snapshots**.
 * Set **Maven home directory**.
+
+[[https://github.com/choonchernlim/app-dev-survival-guide/blob/master/intellij-idea/maven.png|alt=Maven]]
 
 ### Maven - Runner
 
@@ -39,11 +43,15 @@ Steps
 * Set **VM Options** to `-Xms2048m -Xmx2048m -XX:PermSize=256m -XX:MaxPermSize=512m`.
 * Set **JRE** to `jdk.version`.
 
+[[https://github.com/choonchernlim/app-dev-survival-guide/blob/master/intellij-idea/maven-runner.png|alt=Maven - Runner]]
+
 ### JavaScript
 
 Steps
 * `Languages & Frameworks` > `JavaScript`
 * Set **JavaScript language version** to `JXS Harmony`.
+
+[[https://github.com/choonchernlim/app-dev-survival-guide/blob/master/intellij-idea/javascript.png|alt=JavaScript]]
 
 ### JavaScript - ESLint
 
@@ -60,3 +68,5 @@ Steps
 
 Postrequisites
 * Leave **ESLint package** blank. This value will be set per project once `mvn install` is executed.
+
+[[https://github.com/choonchernlim/app-dev-survival-guide/blob/master/intellij-idea/javascript-eslint.png|alt=JavaScript - ESLint]]
