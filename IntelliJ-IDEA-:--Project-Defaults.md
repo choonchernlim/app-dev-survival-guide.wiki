@@ -15,7 +15,7 @@ Steps
 * `Editor` > `Code Style`
 * Set **Scheme** to `AppDev`.
 
-[[https://github.com/choonchernlim/app-dev-survival-guide/blob/master/intellij-idea/code-style.png|alt=Code Style]]
+[[https://github.com/choonchernlim/app-dev-survival-guide/blob/master/intellij-idea/defaults-code-style.png|alt=Code Style]]
 
 ### Maven
 
@@ -29,7 +29,7 @@ Steps
 * Check **Always update snapshots**.
 * Set **Maven home directory**.
 
-[[https://github.com/choonchernlim/app-dev-survival-guide/blob/master/intellij-idea/maven.png|alt=Maven]]
+[[https://github.com/choonchernlim/app-dev-survival-guide/blob/master/intellij-idea/defaults-maven.png|alt=Maven]]
 
 ### Maven - Runner
 
@@ -41,9 +41,9 @@ Steps
 * `Build, Execution, Deployment` > `Build Tools` > `Maven` > `Runner`.
 * Check **Run in background**.
 * Set **VM Options** to `-Xms2048m -Xmx2048m -XX:PermSize=256m -XX:MaxPermSize=512m`.
-* Set **JRE** to `jdk.version`.
+* Set **JRE** to match `jdk.version`.
 
-[[https://github.com/choonchernlim/app-dev-survival-guide/blob/master/intellij-idea/maven-runner.png|alt=Maven - Runner]]
+[[https://github.com/choonchernlim/app-dev-survival-guide/blob/master/intellij-idea/defaults-maven-runner.png|alt=Maven - Runner]]
 
 ### JavaScript
 
@@ -51,7 +51,7 @@ Steps
 * `Languages & Frameworks` > `JavaScript`
 * Set **JavaScript language version** to `JXS Harmony`.
 
-[[https://github.com/choonchernlim/app-dev-survival-guide/blob/master/intellij-idea/javascript.png|alt=JavaScript]]
+[[https://github.com/choonchernlim/app-dev-survival-guide/blob/master/intellij-idea/defaults-javascript.png|alt=JavaScript]]
 
 ### JavaScript - ESLint
 
@@ -69,4 +69,19 @@ Steps
 Postrequisites
 * Leave **ESLint package** blank. This value will be set per project once `mvn install` is executed.
 
-[[https://github.com/choonchernlim/app-dev-survival-guide/blob/master/intellij-idea/javascript-eslint.png|alt=JavaScript - ESLint]]
+[[https://github.com/choonchernlim/app-dev-survival-guide/blob/master/intellij-idea/defaults-javascript-eslint.png|alt=JavaScript - ESLint]]
+
+## Project Defaults > Project Structure
+
+### Project
+
+Prerequisites
+* Go to [choonchernlim-archetype-webapp's pom.xml](https://github.com/choonchernlim/choonchernlim-archetype-webapp/blob/master/pom.xml).
+* Remember `jdk.version` value.
+
+Steps
+* `Project Settings` > `Project`.
+* Set **Project SDK** to match `jdk.version`.
+* Set **Project language level** to match `jdk.version`.
+
+[[https://github.com/choonchernlim/app-dev-survival-guide/blob/master/intellij-idea/defaults-project.png|alt=Project]]
