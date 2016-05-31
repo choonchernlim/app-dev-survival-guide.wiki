@@ -57,3 +57,6 @@ Steps
 * Check **Enable**.
 * Set **Node interpreter** to the installed Node.js.
 * Check **Search for .eslintrc**.
+
+Postrequisites
+* Leave **ESLint package** blank. This value will be set per project once `mvn install` is executed.
