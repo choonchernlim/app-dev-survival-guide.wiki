@@ -19,11 +19,23 @@ Steps
 
 Prerequisites
 * Go to [choonchernlim-archetype-webapp's pom.xml](https://github.com/choonchernlim/choonchernlim-archetype-webapp/blob/master/pom.xml).
-* Take note of `maven.min.version` value.
+* Remember `maven.min.version` value.
 * If your Maven version is earlier than `maven.min.version`, install the latest version from [Apache Maven](https://maven.apache.org/download.cgi) or [Homebrew](http://brew.sh/) it.
 
 Steps
-* `Build, Execution, Deployment` > `Build Tools` > `Maven`
+* `Build, Execution, Deployment` > `Build Tools` > `Maven`.
 * Check **Always update snapshots**.
 * Set **Maven home directory**.
+
+### Maven > Runner
+
+Prerequisites
+* Go to [choonchernlim-archetype-webapp's pom.xml](https://github.com/choonchernlim/choonchernlim-archetype-webapp/blob/master/pom.xml).
+* Remember `jdk.version` value.
+
+Steps
+* `Build, Execution, Deployment` > `Build Tools` > `Maven` > `Runner`.
+* Check **Run in background**.
+* Set **VM Options** to `-Xms2048m -Xmx2048m -XX:PermSize=256m -XX:MaxPermSize=512m`.
+* Set **JRE** to `jdk.version`.
 
