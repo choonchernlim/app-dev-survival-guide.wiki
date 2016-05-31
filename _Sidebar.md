@@ -1,4 +1,4 @@
-### App Dev Survival Guide
+**Table of Contents**
 
 * [Home](https://github.com/choonchernlim/app-dev-survival-guide/wiki)
 
