@@ -12,5 +12,18 @@ Prerequisites
 * Visit [intellij-config](https://github.com/choonchernlim/intellij-config) and follow the instructions to install the code styles, file templates and live templates.
 
 Steps
-* **Default Preferences** dialog > `Editor` > `Code Style`
+* `Editor` > `Code Style`
 * Set **Scheme** to `AppDev`.
+
+### Maven
+
+Prerequisites
+* Go to [choonchernlim-archetype-webapp's pom.xml](https://github.com/choonchernlim/choonchernlim-archetype-webapp/blob/master/pom.xml).
+* Take note of `maven.min.version` value.
+* If your Maven version is earlier than `maven.min.version`, install the latest version from [Apache Maven](https://maven.apache.org/download.cgi) or [Homebrew](http://brew.sh/) it.
+
+Steps
+* `Build, Execution, Deployment` > `Build Tools` > `Maven`
+* Check **Always update snapshots**.
+* Set **Maven home directory**.
+
