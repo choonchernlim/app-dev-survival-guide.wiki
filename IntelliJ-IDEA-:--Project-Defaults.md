@@ -1,7 +1,7 @@
 A one-time configuration to reduce the manual configuration steps needed to be done on each newly created (or checked out) projects.
 
 * From the **Welcome** dialog, select `Configure` > `Project Defaults`.
-* There are 2 things cover here: **Settings** and **Project Structure**.
+* 2 things are covered here: **Settings** and **Project Structure**.
 
 [[https://github.com/choonchernlim/app-dev-survival-guide/blob/master/intellij-idea/welcome-dialog.png|alt=Welcome Dialog]]
 
