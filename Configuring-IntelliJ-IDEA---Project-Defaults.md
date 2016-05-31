@@ -4,13 +4,13 @@ A one-time configuration to reduce the manual configuration steps needed to be d
 
 [[https://github.com/choonchernlim/app-dev-survival-guide/blob/master/intellij-idea/welcome-dialog.png|alt=Welcome Dialog]]
 
-# `Configure` > `Project Defaults` > `Settings`
+## Project Defaults > Settings
 
-## Code Style
+### Code Style
 
-### Prerequisites
+Prerequisites
 * Visit [intellij-config](https://github.com/choonchernlim/intellij-config) and follow the instructions to install the code styles, file templates and live templates.
 
-### Steps
+Steps
 * **Default Preferences** dialog > `Editor` > `Code Style`
 * Set **Scheme** to `AppDev`.
