@@ -27,7 +27,7 @@ Steps
 * Check **Always update snapshots**.
 * Set **Maven home directory**.
 
-### Maven > Runner
+### Maven - Runner
 
 Prerequisites
 * Go to [choonchernlim-archetype-webapp's pom.xml](https://github.com/choonchernlim/choonchernlim-archetype-webapp/blob/master/pom.xml).
@@ -39,3 +39,21 @@ Steps
 * Set **VM Options** to `-Xms2048m -Xmx2048m -XX:PermSize=256m -XX:MaxPermSize=512m`.
 * Set **JRE** to `jdk.version`.
 
+### JavaScript
+
+Steps
+* `Languages & Frameworks` > `JavaScript`
+* Set **JavaScript language version** to `JXS Harmony`.
+
+### JavaScript - ESLint
+
+Prerequisites
+* Go to [choonchernlim-archetype-webapp's WAR pom.xml](https://github.com/choonchernlim/choonchernlim-archetype-webapp/blob/master/choonchernlim-archetype-webapp-webapp/choonchernlim-archetype-webapp-webapp-war/pom.xml).
+* Remember `nodeVersion` value under `frontend-maven-plugin`.
+* If your Node.js version is earlier than `nodeVersion`, install the latest version using [Node Version Manager](https://github.com/creationix/nvm) (preferred) or from [Node.js](https://nodejs.org/).
+
+Steps
+* `Languages & Frameworks` > `JavaScript` > `Code Quality Tools` > `ESLint`.
+* Check **Enable**.
+* Set **Node interpreter** to the installed Node.js.
+* Check **Search for .eslintrc**.
