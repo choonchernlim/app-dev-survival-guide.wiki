@@ -87,7 +87,7 @@ Steps
 [[https://github.com/choonchernlim/app-dev-survival-guide/blob/master/intellij-idea/defaults-nodejs-and-npm-install-plugin.png|alt=Node.js and NPM - Installing Plugin]]
  
 * Set **Node interpreter** to the installed Node.js.
-* Click **Enable** button to enable Node.js Core library for the whole project.
+* Click **Enable** button to enable Node.js Core library.
 
 [[https://github.com/choonchernlim/app-dev-survival-guide/blob/master/intellij-idea/defaults-nodejs-and-npm-enable-plugin.png|alt=Node.js and NPM - Enabling Plugin]]
 
