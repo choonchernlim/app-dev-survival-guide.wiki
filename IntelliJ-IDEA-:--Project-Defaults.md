@@ -73,6 +73,24 @@ Postrequisites
 
 [[https://github.com/choonchernlim/app-dev-survival-guide/blob/master/intellij-idea/defaults-javascript-eslint.png|alt=JavaScript - ESLint]]
 
+### Node.js and NPM
+
+Prerequisites
+* Go to [choonchernlim-archetype-webapp's WAR pom.xml](https://github.com/choonchernlim/choonchernlim-archetype-webapp/blob/master/choonchernlim-archetype-webapp-webapp/choonchernlim-archetype-webapp-webapp-war/pom.xml).
+* Remember `nodeVersion` value under `frontend-maven-plugin`.
+* If your Node.js version is earlier than `nodeVersion`, install the specific version using [Node Version Manager](https://github.com/creationix/nvm) (preferred) or from [Node.js](https://nodejs.org/).
+
+Steps
+* `Languages & Frameworks` > `Node.js and NPM`.
+ * If `Node.js and NPM` does not exist, go to `Plugins` > `Browse repositories...` > Search for `NodeJS` and install it first.
+
+[[https://github.com/choonchernlim/app-dev-survival-guide/blob/master/intellij-idea/defaults-nodejs-and-npm-install-plugin.png|alt=Node.js and NPM - Installing Plugin]]
+ 
+* Set **Node interpreter** to the installed Node.js.
+* Click **Enable** button to enable Node.js Core library for the whole project.
+
+[[https://github.com/choonchernlim/app-dev-survival-guide/blob/master/intellij-idea/defaults-nodejs-and-npm-enable-plugin.png|alt=Node.js and NPM - Enabling Plugin]]
+
 ## Project Defaults > Project Structure
 
 ### Project
