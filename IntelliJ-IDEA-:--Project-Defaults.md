@@ -82,7 +82,7 @@ Prerequisites
 
 Steps
 * `Languages & Frameworks` > `Node.js and NPM`.
- * If this menu item does not exist, go to `Plugins` > `Browse repositories...` > Search for `NodeJS` and install it first.
+ * Note: If this menu item does not exist, go to `Plugins` > `Browse repositories...` > Search for `NodeJS` and install it first.
 
 [[https://github.com/choonchernlim/app-dev-survival-guide/blob/master/intellij-idea/defaults-nodejs-and-npm-install-plugin.png|alt=Node.js and NPM - Installing Plugin]]
  
