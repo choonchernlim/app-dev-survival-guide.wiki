@@ -69,7 +69,7 @@ Steps
 * Check **Search for .eslintrc**.
 
 Postrequisites
-* Leave **ESLint package** blank. This value will be set per project once `mvn install` is executed.
+* Leave **ESLint package** blank. This value will be set per project once `npm install` is executed.
 
 [[https://github.com/choonchernlim/app-dev-survival-guide/blob/master/intellij-idea/defaults-javascript-eslint.png|alt=JavaScript - ESLint]]
 
