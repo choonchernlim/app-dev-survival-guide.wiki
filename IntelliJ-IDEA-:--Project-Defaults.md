@@ -51,7 +51,7 @@ Steps
 
 Steps
 * `Languages & Frameworks` > `JavaScript`
-* Set **JavaScript language version** to `JXS Harmony`.
+* Set **JavaScript language version** to `JSX Harmony`.
 
 [[https://github.com/choonchernlim/app-dev-survival-guide/blob/master/intellij-idea/defaults-javascript.png|alt=JavaScript]]
 
